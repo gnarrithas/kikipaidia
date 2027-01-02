@@ -49,3 +49,4 @@
 2026-12-30 sudan
 2026-12-31 united_kingdom
 2027-01-01 maldives
+2027-01-02 chad
